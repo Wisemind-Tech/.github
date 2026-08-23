@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/assets/logo.jpg" alt="Wisemind" width="120" />
+<img src="assets/logo.jpg" alt="Wisemind" width="120" />
 
 # Wisemind
 
