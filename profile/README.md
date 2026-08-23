@@ -23,19 +23,19 @@ To empower 10 African founders to build high-impact, AI-driven unicorn companies
 ## 🏛️ How we work
 
 **Understanding in Depth**
-We go beyond surface-level knowledge and understand our domain(s) deeply — and demonstrate this through intellectual contributions like writing and presentations.
+We go beyond surface-level knowledge and understand our domains deeply, then share what we learn through writing, presentations, and internal documentation.
 
 **Business Focus**
-Technical skills matter, but understanding business value matters more. We translate technical capabilities into real business outcomes.
+Technical skill matters, but understanding business value matters more. We translate technical capability into measurable business outcomes.
 
 **Bias Towards Delivery**
-Ideas are cheap. Execution is everything. We follow efficient delivery processes and showcase our work with working solutions, not just impressive demos.
+Ideas are cheap. Execution is everything. We follow efficient delivery processes and demonstrate progress with working solutions, not just polished demos.
 
 ---
 
 ## What we do
 
-We partner with founders and high-growth businesses to design, build, and ship AI-native software — from early-stage product to scale.
+We partner with founders and high-growth businesses to design, build, and ship AI-native software, from early-stage product to scale.
 
 ## Work with us
 
