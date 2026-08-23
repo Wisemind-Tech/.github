@@ -31,8 +31,6 @@ Technical skill matters, but understanding business value matters more. We trans
 **Bias Towards Delivery**
 Ideas are cheap. Execution is everything. We follow efficient delivery processes and demonstrate progress with working solutions, not just polished demos.
 
----
-
 ## What we do
 
 We partner with founders and high-growth businesses to design, build, and ship AI-native software, from early-stage product to scale.
@@ -43,8 +41,6 @@ Building something ambitious? We'd like to hear about it.
 
 📧 [hello@wisemind.co.za](mailto:hello@wisemind.co.za) · 🌐 [wisemind.co.za](https://wisemind.co.za)
 
----
-
 <div align="center">
-<sub>© Wisemind. Building AI-native software with African founders.</sub>
+<sub>© Wisemind Technologies (pty) Ltd. Building AI-native software with African founders and growing businesses.</sub>
 </div>
