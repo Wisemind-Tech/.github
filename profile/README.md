@@ -4,7 +4,7 @@
 
 # Wisemind
 
-**AI-native software, built alongside Africa's most visionary founders and growing businesses.**
+**Software, built alongside Africa's most visionary founders and growing businesses.**
 
 [Website](https://wisemind.co.za) · [hello@wisemind.co.za](mailto:hello@wisemind.co.za)
 
