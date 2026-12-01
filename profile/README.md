@@ -14,11 +14,11 @@
 
 ## 🔭 Vision
 
-To be the premier technology partner building AI-native, high-impact software alongside visionary founders and high-growth businesses.
+To be the premier technology partner building high-impact software alongside visionary founders and high-growth businesses.
 
 ## 🚩 Mission
 
-To empower 10 African founders to build high-impact, AI-driven unicorn companies by 2035.
+To empower 10 African founders to build high-impact, Software-driven unicorn companies by 2035.
 
 ## 🏛️ How we work
 
