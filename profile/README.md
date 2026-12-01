@@ -18,7 +18,7 @@ To be the premier technology partner building high-impact software alongside vis
 
 ## 🚩 Mission
 
-To empower 10 African founders to build high-impact, Software-driven unicorn companies by 2035.
+To empower 10 African founders to build high-impact, software-driven unicorn companies by 2035.
 
 ## 🏛️ How we work
 
@@ -33,7 +33,7 @@ Ideas are cheap. Execution is everything. We follow efficient delivery processes
 
 ## What we do
 
-We partner with founders and high-growth businesses to design, build, and ship AI-native software, from early-stage product to scale.
+We partner with founders and high-growth businesses to design, build, and ship software, from early-stage product to scale.
 
 ## Work with us
 
@@ -42,5 +42,5 @@ Building something ambitious? We'd like to hear about it.
 📧 [hello@wisemind.co.za](mailto:hello@wisemind.co.za) · 🌐 [wisemind.co.za](https://wisemind.co.za)
 
 <div align="center">
-<sub>© Wisemind Technologies (pty) Ltd. Building AI-native software with African founders and growing businesses.</sub>
+<sub>© Wisemind Technologies (pty) Ltd. Building software with African founders and growing businesses.</sub>
 </div>
